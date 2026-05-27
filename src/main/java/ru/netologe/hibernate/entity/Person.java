@@ -11,19 +11,11 @@ import lombok.*;
 @RequiredArgsConstructor
 @Entity
 public class Person {
-    /** Первичный ключ */
+    /** Первичный ключ, состоящий из имени, фамилии и возраста */
     @EmbeddedId
     private PersonPK personPK;
-    /** Имя */
-    private String name;
-    /** Фамилия */
-    private String surname;
-    /** Возраст */
-    private int age;
     /** Номер телефона */
     private String phone_number;
     /** Город проживания */
     private String cityOfLiving;
-
-    public Person() {}
 }

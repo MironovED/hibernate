@@ -35,4 +35,13 @@ public class PersonPK implements Serializable {
         PersonPK person = (PersonPK) obj;
         return name.equals(person.name) && surname.equals(person.surname) && age == person.age;
     }
+
+    @Override
+    public String toString() {
+        return "PersonPK{" +
+                "name='" + name + '\'' +
+                ", surname='" + surname + '\'' +
+                ", age=" + age +
+                '}';
+    }
 }
