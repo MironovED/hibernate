@@ -23,4 +23,13 @@ public class HibernateController {
         List<Person> persons = hibernateRepository.getPersonsByCity(city);
         return new ResponseEntity<>(persons, HttpStatus.OK);
     }
+
+    @GetMapping(value = "/products/fetch-product")
+    public ResponseEntity<String> getProductByName(@RequestParam("name") String name) {
+        List<String> productNames = hibernateRepository.getProductName(name);
+        if(productNames.isEmpty()){
+            return new ResponseEntity<>("Не найден товар по данному клиенту", HttpStatus.NOT_FOUND);
+        }
+        return new ResponseEntity<>(productNames.get(0), HttpStatus.OK);
+    }
 }

@@ -23,4 +23,15 @@ public class HibernateRepository {
         List<Person> result = query.getResultList();
         return  result;
     }
+
+    public List<String> getProductName(String name) {
+        String sqlQuery = "SELECT o.productName FROM Orders o " +
+                "JOIN o.customers c " +
+                "WHERE lower(c.name) = lower(:name)";
+
+        var query = entityManager.createQuery(sqlQuery, String.class);
+        query.setParameter("name", name);
+        List<String> result = query.getResultList();
+        return  result;
+    }
 }
