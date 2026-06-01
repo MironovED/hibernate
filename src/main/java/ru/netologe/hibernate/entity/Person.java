@@ -18,4 +18,13 @@ public class Person {
     private String phone_number;
     /** Город проживания */
     private String cityOfLiving;
+
+    @Override
+    public String toString() {
+        return "Person{" +
+                "personPK=" + personPK +
+                ", phone_number='" + phone_number + '\'' +
+                ", cityOfLiving='" + cityOfLiving + '\'' +
+                '}';
+    }
 }
