@@ -52,3 +52,6 @@ bin/
 .DS_Store
 /.mvn/
 /.gitattributes
+/pgdata
+/mvnw
+/mvnw.cmd
