@@ -1,8 +1,5 @@
 package ru.netologe.hibernate.repository;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.EntityManager;
-import jakarta.persistence.PersistenceContext;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 import ru.netologe.hibernate.entity.Person;
